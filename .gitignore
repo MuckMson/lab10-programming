@@ -1,0 +1,4 @@
+wordle
+*.o
+*.d
+.DS_Store
